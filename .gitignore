@@ -1,0 +1,13 @@
+# Session outputs (QR codes, per-item results, final PDFs)
+skill/output/
+**/output/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+*.egg-info/
+
+# OS
+.DS_Store
